@@ -218,7 +218,7 @@ byId("payment-form")?.addEventListener("submit", (event) => {
     title.textContent = kind === "tuition" ? "Оплата занятий" : "Пожертвование";
     commentLabel.textContent = "Комментарий к платежу";
     description.textContent = kind === "tuition"
-      ? `Оплата занятий в ансамбле «Эльданс»${student ? ` · ${student}` : ""}`
+      ? `Пожертвование на оплату занятий в ансамбле «Эльданс»${student ? ` · ${student}` : ""}`
       : "Пожертвование на развитие коллектива: костюмы, реквизит и поездки";
     amount.textContent = formatRubles(selectedAmount(kind));
     details.append(title, commentLabel, description);
