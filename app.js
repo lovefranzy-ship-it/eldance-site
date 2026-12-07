@@ -205,13 +205,22 @@ byId("payment-form")?.addEventListener("submit", (event) => {
   }
   const summary = paymentDialog.querySelector(".dialog-summary");
   summary.replaceChildren();
+  const student = byId("payment-form").elements.namedItem("student")?.value.trim();
   selected.forEach(([kind]) => {
     const row = document.createElement("div");
-    const title = document.createElement("span");
+    row.className = "dialog-payment-row";
+    const details = document.createElement("div");
+    details.className = "dialog-payment-meta";
+    const title = document.createElement("strong");
+    const description = document.createElement("small");
     const amount = document.createElement("strong");
     title.textContent = kind === "tuition" ? "Оплата занятий" : "Пожертвование";
+    description.textContent = kind === "tuition"
+      ? `Занятия в ансамбле «Эльданс»${student ? ` · ${student}` : ""}`
+      : "На костюмы, реквизит и поездки ансамбля";
     amount.textContent = formatRubles(selectedAmount(kind));
-    row.append(title, amount);
+    details.append(title, description);
+    row.append(details, amount);
     summary.append(row);
   });
   const totalRow = document.createElement("div");

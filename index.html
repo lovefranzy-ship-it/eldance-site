@@ -9,7 +9,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="styles.css?v=city-label-20261207" />
+    <link rel="stylesheet" href="styles.css?v=payment-modal-20261207" />
     <script src="app.js" defer></script>
   </head>
   <body>
@@ -301,6 +301,7 @@
             <h2>Оплата занятий</h2>
             <p>Укажите ученика, отметьте оплату занятий, пожертвование или оба варианта. Для каждого выберите сумму.</p>
             <label class="field student-field"><span>ФИО ученика и группа</span><input name="student" placeholder="Например: Анна Соколова · Средняя группа" /></label>
+            <div class="payment-choices">
             <fieldset class="payment-choice" data-choice="tuition">
               <label class="choice-title"><input type="checkbox" name="tuition-check" checked /><span class="fake-check" aria-hidden="true">✓</span><strong>Оплата занятий</strong></label>
               <span class="choice-description">Абонемент на занятия</span>
@@ -323,20 +324,10 @@
               </div>
               <input class="amount-custom" type="number" min="1" inputmode="numeric" placeholder="Введите сумму, ₽" data-custom="donation" hidden />
             </fieldset>
+            </div>
             <button class="button button-primary payment-submit" type="submit">Перейти к оплате · <span id="payment-total">4 500 ₽</span></button>
             <p class="payment-note">Если отмечены оба варианта, сформируются два отдельных платежа. Можно выбрать один или оба.</p>
           </form>
-          <aside class="payment-preview">
-            <span class="preview-kicker">Пример подтверждения</span>
-            <h3>Платёж готов к оплате</h3>
-            <div class="payment-ticket">
-              <span>Выбранный платёж</span><strong>Оплата занятий</strong><small>Занятия в ансамбле «Эльданс» · Анна Соколова</small><b>4 500 ₽</b>
-            </div>
-            <div class="payment-ticket donation-ticket">
-              <span>Платёж 2 из 2</span><strong>На развитие коллектива</strong><small>Сценические костюмы, реквизит и поездки ансамбля</small><b>1 000 ₽</b>
-            </div>
-            <div class="payment-total-preview"><strong>Два отдельных платежа</strong><b>Итого: 5 500 ₽</b></div>
-          </aside>
         </div>
       </section>
     </main>
@@ -377,10 +368,11 @@
     </dialog>
     <dialog class="payment-dialog" id="payment-dialog">
       <button class="dialog-close" type="button" aria-label="Закрыть">×</button>
-      <span class="preview-kicker">Пробный макет</span>
-      <h2>Платёж выбран</h2>
-      <p>Подключение банковской оплаты выполняется отдельно. Здесь собран только интерфейс выбора платежей.</p>
+      <span class="preview-kicker">Подтверждение оплаты</span>
+      <h2>Платёж готов к оплате</h2>
+      <p>Проверьте выбранные варианты и суммы.</p>
       <div class="dialog-summary"></div>
+      <p class="dialog-disclaimer">Демо-окно: банковская оплата пока не подключена.</p>
       <button class="button button-primary dialog-ok" type="button">Понятно</button>
     </dialog>
     <div class="toast" role="status" aria-live="polite"></div>

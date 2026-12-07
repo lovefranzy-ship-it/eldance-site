@@ -186,13 +186,13 @@ h2 { margin: 0; font-family: var(--serif); font-size: clamp(46px, 4.75vw, 68px);
 .review-card > span:last-child { margin-top: 3px; color: #8b6d25; font-size: 11px; }
 
 .payment { padding: 72px 0; background: var(--stage); }
-.payment-inner { display: grid; grid-template-columns: minmax(0, 1fr) minmax(360px, .9fr); gap: 24px; align-items: start; }
-.payment-form, .payment-preview { border: 1px solid rgba(232,203,122,.25); border-radius: 28px; background: var(--card); }
-.payment-form { padding: 34px; }
+.payment-inner { display: block; }
+.payment-form { width: 100%; padding: 34px; border: 1px solid rgba(232,203,122,.25); border-radius: 28px; background: var(--card); }
 .payment-form h2 { font-size: 52px; }
 .payment-form > p { margin: 10px 0 24px; color: var(--muted); font-size: 14px; }
 .student-field { margin-bottom: 20px; }
-.payment-choice { min-width: 0; margin: 0 0 14px; padding: 16px; border: 1px solid rgba(199,188,175,.18); border-radius: 18px; }
+.payment-choices { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-bottom: 14px; }
+.payment-choice { min-width: 0; margin: 0; padding: 16px; border: 1px solid rgba(199,188,175,.18); border-radius: 18px; }
 .choice-title { display: flex; align-items: center; gap: 9px; cursor: pointer; }
 .choice-title input { position: absolute; width: 1px; height: 1px; opacity: 0; }
 .fake-check { display: grid; width: 20px; height: 20px; place-items: center; border: 1px solid #86796c; border-radius: 5px; color: transparent; font-size: 14px; }
@@ -205,17 +205,7 @@ h2 { margin: 0; font-family: var(--serif); font-size: clamp(46px, 4.75vw, 68px);
 .amount-custom { display: block; width: calc(100% - 29px); height: 42px; margin: 10px 0 0 29px; padding: 0 14px; border: 1px solid rgba(199,188,175,.24); border-radius: 10px; background: #120d0d; color: var(--text); }
 .payment-submit { width: 100%; margin-top: 2px; }
 .payment-note { margin: 12px 0 0 !important; font-size: 12px !important; }
-.payment-preview { padding: 30px; }
 .preview-kicker { color: var(--gold); font-size: 11px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
-.payment-preview h3 { margin: 8px 0 22px; font-family: var(--serif); font-size: 32px; font-weight: 600; }
-.payment-ticket { display: grid; gap: 5px; padding: 17px; border: 1px solid rgba(232,203,122,.3); border-radius: 16px; background: rgba(12,8,8,.46); }
-.payment-ticket + .payment-ticket { margin-top: 12px; }
-.payment-ticket span { color: var(--gold); font-size: 10px; letter-spacing: .12em; text-transform: uppercase; }
-.payment-ticket strong { font-size: 14px; }
-.payment-ticket small { color: var(--muted); font-size: 12px; }
-.payment-ticket b { justify-self: end; font-size: 18px; }
-.payment-total-preview { display: flex; justify-content: space-between; gap: 12px; margin-top: 14px; padding-top: 14px; border-top: 1px solid rgba(232,203,122,.22); font-size: 13px; }
-.payment-total-preview b { color: var(--gold); }
 
 .footer { padding: 48px 0; background: var(--stage); }
 .footer-card { width: min(1344px, calc(100% - 64px)); margin: 0 auto; padding: 42px 48px 34px; border: 1px solid rgba(199,188,175,.2); border-radius: 32px; background: var(--card); }
@@ -259,7 +249,12 @@ h2 { margin: 0; font-family: var(--serif); font-size: clamp(46px, 4.75vw, 68px);
 .payment-dialog h2 { margin-top: 8px; font-size: 40px; }
 .payment-dialog > p { color: var(--muted); font-size: 14px; }
 .dialog-summary { display: grid; gap: 8px; margin: 20px 0; padding: 16px; border: 1px solid var(--line); border-radius: 14px; }
-.dialog-summary div { display: flex; justify-content: space-between; gap: 12px; }
+.dialog-summary > .dialog-payment-row { display: grid; grid-template-columns: minmax(0,1fr) auto; align-items: center; gap: 16px; }
+.dialog-payment-meta { display: grid; gap: 4px; }
+.dialog-payment-meta small { color: var(--muted); font-size: 12px; line-height: 1.4; }
+.dialog-payment-row > strong { white-space: nowrap; }
+.dialog-summary > .summary-total { display: flex; justify-content: space-between; gap: 12px; margin-top: 6px; padding-top: 12px; border-top: 1px solid var(--line); }
+.dialog-disclaimer { margin: -8px 0 18px; font-size: 11px !important; line-height: 1.45; }
 .dialog-ok { width: 100%; }
 .toast { position: fixed; z-index: 50; right: 24px; bottom: 24px; max-width: calc(100vw - 48px); padding: 14px 18px; border: 1px solid rgba(232,203,122,.4); border-radius: 14px; background: #241a1b; box-shadow: 0 12px 36px rgba(0,0,0,.35); opacity: 0; pointer-events: none; transform: translateY(12px); transition: opacity .2s ease, transform .2s ease; }
 .toast.is-visible { opacity: 1; transform: translateY(0); }
@@ -275,7 +270,7 @@ h2 { margin: 0; font-family: var(--serif); font-size: clamp(46px, 4.75vw, 68px);
   .about-copy { padding: 24px; }
   .schedule-row { grid-template-columns: minmax(0,1.2fr) minmax(210px,.8fr) minmax(110px,.35fr); gap: 16px; }
   .schedule-row h3 { font-size: 30px; }
-  .payment-inner { grid-template-columns: minmax(0,1fr) minmax(320px,.85fr); }
+  .payment-choices { grid-template-columns: 1fr; }
 }
 
 @media (max-width: 760px) {
@@ -409,7 +404,8 @@ h2 { margin: 0; font-family: var(--serif); font-size: clamp(46px, 4.75vw, 68px);
   .payment-form > p { margin: 8px 0 18px; font-size: 12px; line-height: 1.5; }
   .student-field { margin-bottom: 14px; }
   .student-field input { height: 44px; font-size: 12px; }
-  .payment-choice { margin-bottom: 10px; padding: 12px 10px; border-radius: 15px; }
+  .payment-choices { gap: 10px; margin-bottom: 10px; }
+  .payment-choice { margin-bottom: 0; padding: 12px 10px; border-radius: 15px; }
   .choice-title { gap: 7px; }
   .choice-title strong { font-size: 12px; }
   .fake-check { width: 18px; height: 18px; }
@@ -419,7 +415,6 @@ h2 { margin: 0; font-family: var(--serif); font-size: clamp(46px, 4.75vw, 68px);
   .amount-custom { width: calc(100% - 25px); height: 36px; margin: 8px 0 0 25px; font-size: 11px; }
   .payment-submit { min-height: 44px; font-size: 12px; }
   .payment-note { font-size: 10px !important; line-height: 1.45; }
-  .payment-preview { display: none; }
 
   .footer { padding: 28px 0 16px; }
   .footer-card { width: calc(100% - 32px); padding: 26px 18px 20px; border-radius: 24px; }
