@@ -223,15 +223,8 @@ h2 { margin: 0; font-family: var(--serif); font-size: clamp(46px, 4.75vw, 68px);
 .contact-card a + a { color: var(--muted); font-size: 12px; }
 .footer-middle { display: grid; grid-template-columns: 2fr .9fr; gap: 18px; margin-top: 18px; }
 .map-card, .footer-brand-card { position: relative; min-height: 220px; overflow: hidden; border: 1px solid rgba(199,188,175,.2); border-radius: 20px; background: #211819; }
-.map-card { background: repeating-linear-gradient(157deg, transparent 0 41px, rgba(106,91,87,.19) 42px 47px, transparent 48px 80px), repeating-linear-gradient(32deg, transparent 0 105px, rgba(106,91,87,.15) 106px 111px, transparent 112px 178px), #211819; }
-.map-road { position: absolute; width: 130%; height: 20px; border: 3px solid rgba(171,151,143,.2); border-right: 0; border-left: 0; border-radius: 50%; transform: rotate(-11deg); }
-.road-one { top: 50%; left: -10%; }
-.road-two { top: 16%; left: 14%; transform: rotate(72deg); }
-.road-three { top: 34%; left: 50%; transform: rotate(65deg); }
-.map-label { position: absolute; top: 18px; left: 18px; display: flex; flex-direction: column; gap: 3px; padding: 12px 16px; border-radius: 12px; background: rgba(19,13,13,.92); }
-.map-label strong { color: var(--gold); font-size: 11px; text-transform: uppercase; }
-.map-label span { font-size: 13px; }
-.map-pin { position: absolute; top: 54%; left: 63%; display: grid; width: 28px; height: 34px; place-items: center; border: 2px solid var(--gold); border-radius: 50% 50% 50% 0; background: var(--crimson); color: var(--cream); font-size: 10px; transform: rotate(-45deg); }
+.map-card { background: #211819; }
+.map-card iframe { position: absolute; inset: 0; display: block; width: 100%; height: 100%; border: 0; }
 .footer-brand-card { display: flex; flex-direction: column; justify-content: center; padding: 24px; }
 .footer-wordmark { position: relative; width: 100%; height: 86px; }
 .footer-wordmark .wordmark-outline, .footer-wordmark .wordmark-gold { inset: 0; }
