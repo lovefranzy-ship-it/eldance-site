@@ -166,7 +166,13 @@ const paymentChecks = {
 };
 const paymentDialog = byId("payment-dialog");
 const paymentTotal = byId("payment-total");
+const paymentForm = byId("payment-form");
+const studentInput = paymentForm?.elements.namedItem("student");
 const formatRubles = (amount) => `${new Intl.NumberFormat("ru-RU").format(amount)} ₽`;
+
+function updateStudentRequirement() {
+  if (studentInput) studentInput.required = Boolean(paymentChecks.tuition?.checked);
+}
 
 function selectedAmount(kind) {
   const choice = document.querySelector(`[data-choice="${kind}"]`);
@@ -193,10 +199,13 @@ document.querySelectorAll(".amount-chip").forEach((button) => button.addEventLis
   if (isCustom) custom.focus();
   updatePaymentTotal();
 }));
-Object.values(paymentChecks).forEach((input) => input.addEventListener("change", updatePaymentTotal));
+Object.values(paymentChecks).forEach((input) => input.addEventListener("change", () => {
+  updateStudentRequirement();
+  updatePaymentTotal();
+}));
 document.querySelectorAll(".amount-custom").forEach((input) => input.addEventListener("input", updatePaymentTotal));
 
-byId("payment-form")?.addEventListener("submit", (event) => {
+paymentForm?.addEventListener("submit", (event) => {
   event.preventDefault();
   const selected = Object.entries(paymentChecks).filter(([, input]) => input.checked);
   if (!selected.length) {
@@ -205,6 +214,26 @@ byId("payment-form")?.addEventListener("submit", (event) => {
   }
   const summary = paymentDialog.querySelector(".dialog-summary");
   summary.replaceChildren();
+  const payer = document.createElement("div");
+  payer.className = "dialog-payer";
+  const payerTitle = document.createElement("strong");
+  payerTitle.textContent = "Данные плательщика";
+  payer.append(payerTitle);
+  [
+    ["ФИО ученика и группа", studentInput?.value.trim() || "—"],
+    ["Телефон", paymentForm.elements.namedItem("payer-phone")?.value.trim() || "—"],
+    ["Почта для чека", paymentForm.elements.namedItem("payer-email")?.value.trim() || "—"],
+  ].forEach(([label, value]) => {
+    const line = document.createElement("div");
+    line.className = "dialog-payer-line";
+    const name = document.createElement("span");
+    const content = document.createElement("strong");
+    name.textContent = label;
+    content.textContent = value;
+    line.append(name, content);
+    payer.append(line);
+  });
+  summary.append(payer);
   selected.forEach(([kind]) => {
     const row = document.createElement("div");
     row.className = "dialog-payment-row";
@@ -235,3 +264,4 @@ byId("payment-form")?.addEventListener("submit", (event) => {
 paymentDialog?.querySelector(".dialog-close")?.addEventListener("click", () => paymentDialog.close());
 paymentDialog?.querySelector(".dialog-ok")?.addEventListener("click", () => paymentDialog.close());
 updatePaymentTotal();
+updateStudentRequirement();
