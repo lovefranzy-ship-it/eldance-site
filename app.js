@@ -212,14 +212,16 @@ byId("payment-form")?.addEventListener("submit", (event) => {
     const details = document.createElement("div");
     details.className = "dialog-payment-meta";
     const title = document.createElement("strong");
+    const commentLabel = document.createElement("span");
     const description = document.createElement("small");
     const amount = document.createElement("strong");
     title.textContent = kind === "tuition" ? "Оплата занятий" : "Пожертвование";
+    commentLabel.textContent = "Комментарий к платежу";
     description.textContent = kind === "tuition"
-      ? `Занятия в ансамбле «Эльданс»${student ? ` · ${student}` : ""}`
-      : "На костюмы, реквизит и поездки ансамбля";
+      ? `Оплата занятий в ансамбле «Эльданс»${student ? ` · ${student}` : ""}`
+      : "Пожертвование на развитие коллектива: костюмы, реквизит и поездки";
     amount.textContent = formatRubles(selectedAmount(kind));
-    details.append(title, description);
+    details.append(title, commentLabel, description);
     row.append(details, amount);
     summary.append(row);
   });

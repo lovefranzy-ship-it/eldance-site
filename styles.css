@@ -251,6 +251,7 @@ h2 { margin: 0; font-family: var(--serif); font-size: clamp(46px, 4.75vw, 68px);
 .dialog-summary { display: grid; gap: 8px; margin: 20px 0; padding: 16px; border: 1px solid var(--line); border-radius: 14px; }
 .dialog-summary > .dialog-payment-row { display: grid; grid-template-columns: minmax(0,1fr) auto; align-items: center; gap: 16px; }
 .dialog-payment-meta { display: grid; gap: 4px; }
+.dialog-payment-meta > span { margin-top: 4px; color: var(--gold); font-size: 10px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
 .dialog-payment-meta small { color: var(--muted); font-size: 12px; line-height: 1.4; }
 .dialog-payment-row > strong { white-space: nowrap; }
 .dialog-summary > .summary-total { display: flex; justify-content: space-between; gap: 12px; margin-top: 6px; padding-top: 12px; border-top: 1px solid var(--line); }
