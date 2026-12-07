@@ -1,0 +1,377 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0b0808" />
+    <meta name="description" content="Ансамбль современного стилизованного танца «Эльданс» — занятия для детей и взрослых в Санкт-Петербурге." />
+    <title>Эльданс — ансамбль современного стилизованного танца</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header" id="top">
+      <a class="brand" href="#top" aria-label="Эльданс — на главную">
+        <span class="brand-mark" aria-hidden="true">
+          <img src="assets/emblem-disc.svg" alt="" />
+          <img src="assets/emblem-mark.svg" alt="" />
+        </span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a href="#about">О нас</a>
+        <a href="#moments">Фотогалерея</a>
+        <a href="#moments" data-open-video>Видео галерея</a>
+        <a href="#schedule">Расписание</a>
+        <a href="#events">События</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#payment">Оплата занятий</a>
+      </nav>
+      <a class="button button-primary header-cta" href="#signup">Записаться</a>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-heading">
+        <div class="hero-atmosphere" aria-hidden="true">
+          <span class="hero-haze hero-haze-red"></span>
+          <span class="hero-haze hero-haze-gold"></span>
+          <span class="hero-spotlight"></span>
+          <img class="hero-light hero-light-text" src="assets/hero-text-glow.svg" alt="" />
+          <img class="hero-light hero-light-back" src="assets/hero-backlight.svg" alt="" />
+        </div>
+        <img class="hero-dancers" src="assets/hero-dancers.png" alt="Юные артисты ансамбля «Эльданс» в сценических костюмах" />
+        <div class="hero-floor" aria-hidden="true">
+          <img src="assets/hero-floor-shadow.svg" alt="" />
+          <img src="assets/hero-contact-shadow.svg" alt="" />
+        </div>
+
+        <div class="hero-wordmark" aria-label="Эльданс">
+          <span class="wordmark-outline" aria-hidden="true"></span>
+          <span class="wordmark-gold" aria-hidden="true"></span>
+        </div>
+        <div class="hero-copy">
+          <h1 id="hero-heading">Ансамбль современного<br class="desktop-only" /> стилизованного танца</h1>
+          <p class="eyebrow">Санкт-Петербург · с 2005 года · дети от 2 лет и взрослые</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#signup">Запись в ансамбль</a>
+            <a class="button button-outline" href="#schedule">Расписание</a>
+          </div>
+        </div>
+        <a class="scroll-cue" href="#about" aria-label="Прокрутить к разделу «О нас»"><span></span></a>
+      </section>
+
+      <section class="about section-shell" id="about">
+        <div class="section-inner">
+          <h2>О нас</h2>
+          <div class="about-grid">
+            <figure class="about-photo">
+              <img src="assets/about-ensemble.png" alt="Воспитанники ансамбля «Эльданс» после выступления" />
+            </figure>
+            <div class="about-column">
+              <article class="surface-card about-copy">
+                <p class="lead">«Эльданс» — творческая семья с историей с 2005 года в Санкт-Петербурге.</p>
+                <p>Художественные руководители — Лилия Михайловна Душенкова и Антон Владимирович Душенков — помогают каждому раскрыть потенциал, освоить дисциплину, артистизм и командную работу.</p>
+                <p>В коллективе занимаются дети от 2 лет и взрослые — для каждого возраста создана своя программа. Репертуар насчитывает более 65 постановок: от стилизованного народного и народно-сценического до классики, современной и эстрадной хореографии.</p>
+                <div class="tag-list" aria-label="Направления ансамбля">
+                  <span class="tag">Стилизованный народный</span>
+                  <span class="tag">Народно-сценический</span>
+                  <span class="tag">Классический танец</span>
+                  <span class="tag">Современная хореография</span>
+                  <span class="tag">Эстрадные номера</span>
+                  <span class="tag">Дети от 2 лет и взрослые</span>
+                </div>
+              </article>
+              <div class="stats-grid">
+                <div class="stat-card"><strong>2005</strong><span>год основания</span></div>
+                <div class="stat-card stat-card-gold"><strong>65+</strong><span>постановок</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="moments section-shell" id="moments">
+        <div class="section-inner">
+          <div class="section-heading moments-heading">
+            <div>
+              <h2>Моменты ЭльДанс</h2>
+              <p>Фото и видео ансамбля: выступления, репетиции, поездки и моменты большой творческой семьи.</p>
+            </div>
+            <a class="button button-outline button-small desktop-only" href="#gallery">Все фото</a>
+          </div>
+          <div class="media-tabs" role="tablist" aria-label="Фото и видео">
+            <button class="pill is-active" type="button" role="tab" aria-selected="true" data-media-tab="photos">Фото</button>
+            <button class="pill" type="button" role="tab" aria-selected="false" data-media-tab="videos">Видео</button>
+          </div>
+
+          <div class="media-panel is-active" id="photo-panel" role="tabpanel">
+            <div class="photo-filters" aria-label="Фильтры фотографий">
+              <button class="filter-chip is-active" type="button" data-photo-filter="all">Все фотографии</button>
+              <button class="filter-chip" type="button" data-photo-filter="stage">Сцена и концерты</button>
+              <button class="filter-chip" type="button" data-photo-filter="kremlin">Кремлёвский дворец</button>
+              <button class="filter-chip" type="button" data-photo-filter="folk">Костюмы и стилизации</button>
+              <button class="filter-chip" type="button" data-photo-filter="camp">Творческие лагеря</button>
+            </div>
+            <div class="gallery-grid" id="gallery">
+              <button class="gallery-card gallery-feature" type="button" data-category="stage kremlin" data-photo="gallery-main.png" aria-label="Открыть фото: выступления в Государственном Кремлёвском дворце">
+                <img src="assets/gallery-main.png" alt="Воспитанники ансамбля на сцене" />
+                <span class="photo-label">Главная сцена страны</span>
+                <span class="gallery-caption">Выступления в Государственном Кремлёвском дворце и на площадках Петербурга</span>
+              </button>
+              <button class="gallery-card" type="button" data-category="folk" data-photo="gallery-folk.png" aria-label="Открыть фото: стилизованный народный танец">
+                <img src="assets/gallery-folk.png" alt="Стилизованный народный танец" />
+                <span class="gallery-caption">Стилизованный народный танец</span>
+              </button>
+              <button class="gallery-card" type="button" data-category="stage" data-photo="gallery-concert.png" aria-label="Открыть фото: эстрадные и концертные номера">
+                <img src="assets/gallery-concert.png" alt="Концертное выступление ансамбля" />
+                <span class="gallery-caption">Эстрадные и концертные номера</span>
+              </button>
+              <button class="gallery-card" type="button" data-category="folk" data-photo="gallery-youth.png" aria-label="Открыть фото: детские и юношеские группы">
+                <img src="assets/gallery-youth.png" alt="Юные воспитанники ансамбля" />
+                <span class="gallery-caption">Детские и юношеские группы</span>
+              </button>
+              <button class="gallery-card" type="button" data-category="camp" data-photo="gallery-camps.png" aria-label="Открыть фото: творческие лагеря и фестивали">
+                <img src="assets/gallery-camps.png" alt="Творческая жизнь ансамбля" />
+                <span class="gallery-caption">Творческие лагеря и фестивали</span>
+              </button>
+            </div>
+            <div class="carousel-dots photo-dots" aria-label="Кадры фотогалереи">
+              <button class="dot is-active" aria-label="Фото 1" data-photo-dot="0"></button>
+              <button class="dot" aria-label="Фото 2" data-photo-dot="1"></button>
+              <button class="dot" aria-label="Фото 3" data-photo-dot="2"></button>
+            </div>
+            <a class="button button-outline all-media-button" href="#gallery">Все фото</a>
+          </div>
+
+          <div class="media-panel" id="video-panel" role="tabpanel" hidden>
+            <div class="video-grid">
+              <a class="video-card" href="https://vk.com/eldans" target="_blank" rel="noreferrer">
+                <span class="video-thumb"><img src="assets/gallery-main.png" alt="" /><span class="play-icon" aria-hidden="true">▶</span><span class="video-time">04:18</span></span>
+                <span class="video-category">Государственный Кремлёвский дворец</span>
+                <strong>Юбилейный гала-концерт</strong>
+                <span>Выступление ансамбля на большой сцене.</span>
+              </a>
+              <a class="video-card" href="https://vk.com/eldans" target="_blank" rel="noreferrer">
+                <span class="video-thumb"><img src="assets/gallery-youth.png" alt="" /><span class="play-icon" aria-hidden="true">▶</span><span class="video-time">03:45</span></span>
+                <span class="video-category">100-летие В. Я. Шаинского</span>
+                <strong>Стилизованная постановка</strong>
+                <span>Яркий номер концертной программы.</span>
+              </a>
+              <a class="video-card" href="https://vk.com/eldans" target="_blank" rel="noreferrer">
+                <span class="video-thumb"><img src="assets/gallery-concert.png" alt="" /><span class="play-icon" aria-hidden="true">▶</span><span class="video-time">02:54</span></span>
+                <span class="video-category">Жизнь ансамбля</span>
+                <strong>Поездки и творческие лагеря</strong>
+                <span>Репетиции, поездки и моменты вместе.</span>
+              </a>
+            </div>
+            <a class="button button-outline all-media-button" href="https://vk.com/eldans" target="_blank" rel="noreferrer">Все видео во ВКонтакте <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="schedule section-shell" id="schedule">
+        <div class="section-inner">
+          <div class="section-heading schedule-heading">
+            <div><h2>Расписание</h2><p>Выберите возраст, чтобы найти подходящую группу.</p></div>
+            <div class="schedule-filters" role="group" aria-label="Возраст группы">
+              <button class="schedule-filter is-active" type="button" data-age="all">Все</button>
+              <button class="schedule-filter" type="button" data-age="2-4">2–4 г.</button>
+              <button class="schedule-filter" type="button" data-age="5-9">5–9 л.</button>
+              <button class="schedule-filter" type="button" data-age="10-15">10–15 л.</button>
+              <button class="schedule-filter" type="button" data-age="18+">18+</button>
+            </div>
+          </div>
+          <div class="schedule-list">
+            <article class="schedule-row" data-age-group="2-4">
+              <div><h3>Мама + малыш</h3><p>2–3 года · игровой и ритмический танец</p></div>
+              <p class="schedule-time">Ср 17:00–17:45<br />Сб 11:00–11:45</p>
+              <a href="#signup">Записаться <span>→</span></a>
+            </article>
+            <article class="schedule-row" data-age-group="5-9">
+              <div><h3>Младшая группа</h3><p>4–7 лет · детский и эстрадный танец</p></div>
+              <p class="schedule-time">Вт 17:30–18:30<br />Чт 17:30–18:30</p>
+              <a href="#signup">Записаться <span>→</span></a>
+            </article>
+            <article class="schedule-row" data-age-group="5-9">
+              <div><h3>Средняя группа</h3><p>8–12 лет · современная хореография и фолк</p></div>
+              <p class="schedule-time">Пн 17:30–19:00<br />Ср 17:30–19:00</p>
+              <a href="#signup">Записаться <span>→</span></a>
+            </article>
+            <article class="schedule-row" data-age-group="10-15">
+              <div><h3>Старшая группа</h3><p>13–17 лет · концертный состав и стилизации</p></div>
+              <p class="schedule-time">Вт 18:30–20:15<br />Чт 18:30–20:15</p>
+              <a href="#signup">Записаться <span>→</span></a>
+            </article>
+            <article class="schedule-row" data-age-group="18+">
+              <div><h3>ЭльдMammy и взрослые</h3><p>18+ · любой уровень подготовки</p></div>
+              <p class="schedule-time">Пн 19:30–21:00<br />Пт 19:30–21:00</p>
+              <a href="#signup">Записаться <span>→</span></a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="events section-shell" id="events">
+        <div class="section-inner">
+          <div class="section-heading">
+            <div><h2>События</h2><p>Концерты, юбилейные программы, гастроли и творческая жизнь ансамбля.</p></div>
+            <a class="text-link desktop-only" href="#signup">Все события <span>↗</span></a>
+          </div>
+          <div class="events-track" id="events-track">
+            <article class="event-card">
+              <img src="assets/gallery-main.png" alt="Ансамбль выступает на сцене" />
+              <span class="event-kicker">Государственный Кремлёвский дворец</span>
+              <h3>100-летие В. Я. Шаинского</h3>
+              <p>Воспитанники «Эльданса» выступили со знаменитыми артистами на главной сцене страны.</p>
+            </article>
+            <article class="event-card">
+              <img src="assets/gallery-concert.png" alt="Концертный номер ансамбля" />
+              <span class="event-kicker">Знаковые юбилейные проекты</span>
+              <h3>95-летие Л. А. Лядовой и Л. П. Дербенёва</h3>
+              <p>Яркие концертные номера в федеральных, благотворительных и патриотических программах.</p>
+            </article>
+            <article class="event-card">
+              <img src="assets/about-backdrop.png" alt="Воспитанники и педагоги ансамбля" />
+              <span class="event-kicker">Гастроли и сборы · 2026</span>
+              <h3>Творческие лагеря, поездки и конкурсы</h3>
+              <p>Выступления на площадках Петербурга, фестивали и совместные проекты.</p>
+            </article>
+          </div>
+          <div class="carousel-dots event-dots" aria-label="События">
+            <button class="dot is-active" aria-label="Событие 1" data-event-dot="0"></button>
+            <button class="dot" aria-label="Событие 2" data-event-dot="1"></button>
+            <button class="dot" aria-label="Событие 3" data-event-dot="2"></button>
+          </div>
+          <a class="button button-outline all-media-button mobile-only" href="#signup">Все события</a>
+        </div>
+      </section>
+
+      <section class="signup section-shell" id="signup">
+        <div class="signup-card">
+          <div class="signup-copy">
+            <h2>Запись<br />в ансамбль</h2>
+            <p>Приглашаем детей от 2 лет и взрослых — для каждой возрастной категории продумана своя программа. Поможем выбрать группу на первой встрече.</p>
+          </div>
+          <form class="signup-form" id="signup-form">
+            <label class="field"><span>Имя</span><input name="name" autocomplete="name" placeholder="Как к вам обращаться" required /></label>
+            <label class="field"><span>Телефон</span><input name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+7 (___) ___-__-__" required /></label>
+            <label class="field"><span>Возраст участника</span><input name="age" placeholder="От 2 лет или взрослый" /></label>
+            <label class="field"><span>Направление или группа</span><select name="group"><option value="">Подберём программу вместе</option><option>Мама + малыш</option><option>Детская группа</option><option>Подростковая группа</option><option>Взрослая группа</option></select></label>
+            <button class="button button-gold" type="submit">Записаться в ансамбль</button>
+            <p class="form-note">Нажимая на кнопку, вы соглашаетесь на обработку персональных данных.</p>
+          </form>
+        </div>
+      </section>
+
+      <section class="reviews section-shell" id="reviews">
+        <div class="section-inner">
+          <div class="section-heading"><div><h2>Отзывы</h2><p>Слова родителей, юных артистов и взрослых учеников о творческой семье «Эльданс».</p></div></div>
+          <div class="reviews-track" id="reviews-track">
+            <article class="review-card"><div class="review-top"><span class="stars">★★★★★</span><span class="quote-mark">”</span></div><blockquote>«Пришли в „Эльданс“ в три года, и сразу почувствовали атмосферу большой творческой семьи. Лилия Михайловна и Антон Владимирович бережно прививают любовь к танцу, дисциплину и уверенность.»</blockquote><strong>Мария Соколова</strong><span>Мама воспитанницы · 4 года в ансамбле</span></article>
+            <article class="review-card"><div class="review-top"><span class="stars">★★★★★</span><span class="quote-mark">”</span></div><blockquote>«Невероятные эмоции от поездок, лагерей и выступлений в Государственном Кремлёвском дворце! Костюмы, 65+ разноплановых номеров и тёплая поддержка педагогов — на высшем уровне.»</blockquote><strong>Дмитрий и Анна Волковы</strong><span>Родители участника концертного состава</span></article>
+            <article class="review-card"><div class="review-top"><span class="stars">★★★★★</span><span class="quote-mark">”</span></div><blockquote>«Взрослая программа дала мне красивую осанку, пластику и настоящее вдохновение. Здесь нет случайных людей — в „Эльдансе“ находишь единомышленников и становишься частью живого искусства.»</blockquote><strong>Екатерина Морозова</strong><span>Участница взрослой группы</span></article>
+          </div>
+          <div class="carousel-dots review-dots" aria-label="Отзывы">
+            <button class="dot is-active" aria-label="Отзыв 1" data-review-dot="0"></button>
+            <button class="dot" aria-label="Отзыв 2" data-review-dot="1"></button>
+            <button class="dot" aria-label="Отзыв 3" data-review-dot="2"></button>
+          </div>
+        </div>
+      </section>
+
+      <section class="payment section-shell" id="payment">
+        <div class="section-inner payment-inner">
+          <form class="payment-form" id="payment-form">
+            <h2>Оплата занятий</h2>
+            <p>Укажите ученика, отметьте оплату занятий, пожертвование или оба варианта. Для каждого выберите сумму.</p>
+            <label class="field student-field"><span>ФИО ученика и группа</span><input name="student" placeholder="Например: Анна Соколова · Средняя группа" /></label>
+            <fieldset class="payment-choice" data-choice="tuition">
+              <label class="choice-title"><input type="checkbox" name="tuition-check" checked /><span class="fake-check" aria-hidden="true">✓</span><strong>Оплата занятий</strong></label>
+              <span class="choice-description">Абонемент на занятия</span>
+              <div class="amount-options" role="group" aria-label="Сумма оплаты занятий">
+                <button type="button" class="amount-chip" data-amount="tuition" data-value="3500">3 500 ₽</button>
+                <button type="button" class="amount-chip is-active" data-amount="tuition" data-value="4500">4 500 ₽</button>
+                <button type="button" class="amount-chip" data-amount="tuition" data-value="5500">5 500 ₽</button>
+                <button type="button" class="amount-chip" data-amount="tuition" data-value="custom">Своя сумма</button>
+              </div>
+              <input class="amount-custom" type="number" min="1" inputmode="numeric" placeholder="Введите сумму, ₽" data-custom="tuition" hidden />
+            </fieldset>
+            <fieldset class="payment-choice" data-choice="donation">
+              <label class="choice-title"><input type="checkbox" name="donation-check" /><span class="fake-check" aria-hidden="true">✓</span><strong>Пожертвование</strong></label>
+              <span class="choice-description">На костюмы, реквизит и поездки</span>
+              <div class="amount-options" role="group" aria-label="Сумма пожертвования">
+                <button type="button" class="amount-chip" data-amount="donation" data-value="500">500 ₽</button>
+                <button type="button" class="amount-chip is-active" data-amount="donation" data-value="1000">1 000 ₽</button>
+                <button type="button" class="amount-chip" data-amount="donation" data-value="2000">2 000 ₽</button>
+                <button type="button" class="amount-chip" data-amount="donation" data-value="custom">Своя сумма</button>
+              </div>
+              <input class="amount-custom" type="number" min="1" inputmode="numeric" placeholder="Введите сумму, ₽" data-custom="donation" hidden />
+            </fieldset>
+            <button class="button button-primary payment-submit" type="submit">Перейти к оплате · <span id="payment-total">4 500 ₽</span></button>
+            <p class="payment-note">Если отмечены оба варианта, сформируются два отдельных платежа. Можно выбрать один или оба.</p>
+          </form>
+          <aside class="payment-preview">
+            <span class="preview-kicker">Пример подтверждения</span>
+            <h3>Платёж готов к оплате</h3>
+            <div class="payment-ticket">
+              <span>Выбранный платёж</span><strong>Оплата занятий</strong><small>Занятия в ансамбле «Эльданс» · Анна Соколова</small><b>4 500 ₽</b>
+            </div>
+            <div class="payment-ticket donation-ticket">
+              <span>Платёж 2 из 2</span><strong>На развитие коллектива</strong><small>Сценические костюмы, реквизит и поездки ансамбля</small><b>1 000 ₽</b>
+            </div>
+            <div class="payment-total-preview"><strong>Два отдельных платежа</strong><b>Итого: 5 500 ₽</b></div>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer section-shell" id="contacts">
+      <div class="footer-card">
+        <h2>Контакты</h2>
+        <div class="contact-grid">
+          <div class="contact-card"><span>Адрес</span><strong>улица Победы, 4,<br />Санкт-Петербург</strong></div>
+          <div class="contact-card"><span>Телефон</span><a href="tel:+79643693089">+7 (964) 369-30-89</a></div>
+          <div class="contact-card"><span>Почта</span><a href="mailto:lil-ioffe@yandex.ru">lil-ioffe@yandex.ru</a></div>
+          <div class="contact-card"><span>Соцсети</span><a href="https://vk.ru/eldans" target="_blank" rel="noreferrer">ВКонтакте · @eldans</a><a href="https://vk.ru/eldans" target="_blank" rel="noreferrer">Видео во ВКонтакте ↗</a></div>
+        </div>
+        <div class="footer-middle">
+          <div class="map-card" aria-label="Схема проезда">
+            <div class="map-road road-one"></div><div class="map-road road-two"></div><div class="map-road road-three"></div>
+            <div class="map-label"><strong>Карта проезда</strong><span>улица Победы, 4</span></div>
+            <span class="map-pin" aria-hidden="true">●</span>
+          </div>
+          <div class="footer-brand-card">
+            <div class="footer-wordmark" aria-label="Эльданс"><span class="wordmark-outline"></span><span class="wordmark-gold"></span></div>
+            <span>Ансамбль современного стилизованного танца</span>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <div><span>© ЭльДанс · 2026</span><p>Ансамбль современного стилизованного танца</p></div>
+          <div class="legal-links"><a href="#contacts">Политика конфиденциальности</a><a href="#contacts">Согласие на обработку персональных данных</a></div>
+        </div>
+      </div>
+    </footer>
+
+    <dialog class="lightbox" id="lightbox" aria-label="Просмотр фотографии">
+      <button class="lightbox-close" type="button" aria-label="Закрыть">×</button>
+      <button class="lightbox-arrow lightbox-prev" type="button" aria-label="Предыдущее фото">‹</button>
+      <img src="" alt="" />
+      <button class="lightbox-arrow lightbox-next" type="button" aria-label="Следующее фото">›</button>
+      <p></p>
+    </dialog>
+    <dialog class="payment-dialog" id="payment-dialog">
+      <button class="dialog-close" type="button" aria-label="Закрыть">×</button>
+      <span class="preview-kicker">Пробный макет</span>
+      <h2>Платёж выбран</h2>
+      <p>Подключение банковской оплаты выполняется отдельно. Здесь собран только интерфейс выбора платежей.</p>
+      <div class="dialog-summary"></div>
+      <button class="button button-primary dialog-ok" type="button">Понятно</button>
+    </dialog>
+    <div class="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>
