@@ -67,7 +67,7 @@ button { color: inherit; }
 .wordmark-outline, .wordmark-gold { position: absolute; inset: 0; display: block; background-position: center; background-repeat: no-repeat; background-size: contain; -webkit-mask-position: center; mask-position: center; -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat; -webkit-mask-size: contain; mask-size: contain; }
 .wordmark-outline { background-image: url("assets/hero-logo-outline-fill.svg"); -webkit-mask-image: url("assets/hero-logo-outline-mask.svg"); mask-image: url("assets/hero-logo-outline-mask.svg"); opacity: .36; }
 .wordmark-gold { background-image: url("assets/hero-logo-gold-fill.svg"); -webkit-mask-image: url("assets/hero-logo-gold-mask.svg"); mask-image: url("assets/hero-logo-gold-mask.svg"); }
-.hero-copy { position: absolute; z-index: 4; top: 382px; left: max(64px, calc((100vw - 1440px) / 2 + 64px)); width: min(500px, 40vw); }
+.hero-copy { position: absolute; z-index: 4; top: 310px; left: max(64px, calc((100vw - 1440px) / 2 + 64px)); width: min(500px, 40vw); }
 .hero-copy h1 { max-width: 500px; margin: 0 0 22px; font-family: var(--serif); font-size: clamp(38px, 3vw, 42px); font-weight: 400; line-height: 1.12; }
 .eyebrow { max-width: 560px; margin: 0 0 23px; color: var(--gold); font-size: 14px; font-weight: 700; letter-spacing: .19em; line-height: 1.7; text-transform: uppercase; }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
