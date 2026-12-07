@@ -10,6 +10,48 @@ function showToast(message) {
   toastTimer = window.setTimeout(() => toast.classList.remove("is-visible"), 3600);
 }
 
+// Hero photo slider
+const heroSlider = byId("hero-slider");
+const heroSlides = [...(heroSlider?.querySelectorAll("[data-hero-slide]") || [])];
+const heroDots = [...(heroSlider?.querySelectorAll("[data-hero-dot]") || [])];
+let heroIndex = 0;
+let heroTimer;
+function showHeroSlide(index) {
+  if (!heroSlides.length) return;
+  heroIndex = (index + heroSlides.length) % heroSlides.length;
+  heroSlides.forEach((slide, i) => {
+    const active = i === heroIndex;
+    slide.classList.toggle("is-active", active);
+    slide.setAttribute("aria-hidden", String(!active));
+  });
+  heroDots.forEach((dot, i) => {
+    const active = i === heroIndex;
+    dot.classList.toggle("is-active", active);
+    if (active) dot.setAttribute("aria-current", "true");
+    else dot.removeAttribute("aria-current");
+  });
+}
+heroDots.forEach((dot) => dot.addEventListener("click", () => showHeroSlide(Number(dot.dataset.heroDot))));
+if (heroSlides.length > 1 && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  heroTimer = window.setInterval(() => {
+    if (!document.hidden && !heroSlider.matches(":hover") && !heroSlider.contains(document.activeElement)) showHeroSlide(heroIndex + 1);
+  }, 6200);
+}
+heroSlider?.addEventListener("keydown", (event) => {
+  if (event.key === "ArrowRight") { event.preventDefault(); showHeroSlide(heroIndex + 1); }
+  if (event.key === "ArrowLeft") { event.preventDefault(); showHeroSlide(heroIndex - 1); }
+});
+let heroTouchStart = null;
+heroSlider?.addEventListener("pointerdown", (event) => {
+  heroTouchStart = event.pointerType === "touch" ? event.clientX : null;
+}, { passive: true });
+heroSlider?.addEventListener("pointerup", (event) => {
+  if (heroTouchStart === null) return;
+  const distance = event.clientX - heroTouchStart;
+  if (Math.abs(distance) > 48) showHeroSlide(heroIndex + (distance < 0 ? 1 : -1));
+  heroTouchStart = null;
+}, { passive: true });
+
 // Mobile navigation
 const menuToggle = document.querySelector(".menu-toggle");
 const mainNav = document.querySelector(".main-nav");
