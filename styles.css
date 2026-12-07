@@ -207,8 +207,8 @@ h2 { margin: 0; font-family: var(--serif); font-size: clamp(46px, 4.75vw, 68px);
 .payment-note { margin: 12px 0 0 !important; font-size: 12px !important; }
 .preview-kicker { color: var(--gold); font-size: 11px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
 
-.footer { padding: 48px 0; background: var(--stage); }
-.footer-card { width: min(1344px, calc(100% - 64px)); margin: 0 auto; padding: 42px 48px 34px; border: 1px solid rgba(232,203,122,.46); border-radius: 32px; background: radial-gradient(ellipse at 14% 25%, rgba(153,23,35,.44), transparent 56%), linear-gradient(115deg, #5b0a12, #24090d 88%); }
+.footer { padding: 48px 0; background: #160d0e; }
+.footer-card { width: min(1344px, calc(100% - 64px)); margin: 0 auto; padding: 42px 48px 34px; border: 1px solid rgba(199,188,175,.2); border-radius: 32px; background: var(--card); }
 .footer-card > h2 { margin-bottom: 28px; font-size: 52px; }
 .contact-grid { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 14px; }
 .contact-card { display: flex; min-height: 112px; flex-direction: column; gap: 6px; padding: 16px 18px; border-radius: 18px; background: #211819; }
