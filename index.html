@@ -9,7 +9,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="styles.css?v=payment-contacts-and-mobile-hero-20261207" />
+    <link rel="stylesheet" href="styles.css?v=payment-privacy-note-20261207" />
     <script src="app.js?v=payment-contacts-20261207" defer></script>
   </head>
   <body>
@@ -305,7 +305,6 @@
               <label class="field"><span>Телефон плательщика <small>(обязательно)</small></span><input name="payer-phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="+7 (___) ___-__-__" required /></label>
               <label class="field"><span>Почта для чека <small>(обязательно)</small></span><input name="payer-email" type="email" autocomplete="email" inputmode="email" placeholder="name@example.ru" required /></label>
             </div>
-            <label class="payment-consent"><input name="personal-data-consent" type="checkbox" required /><span>Согласен(на) на обработку персональных данных для связи по оплате и отправки чека.</span></label>
             <div class="payment-choices">
             <fieldset class="payment-choice" data-choice="tuition">
               <label class="choice-title"><input type="checkbox" name="tuition-check" checked /><span class="fake-check" aria-hidden="true">✓</span><strong>Оплата занятий</strong></label>
@@ -331,6 +330,7 @@
             </fieldset>
             </div>
             <button class="button button-primary payment-submit" type="submit">Перейти к оплате · <span id="payment-total">4 500 ₽</span></button>
+            <p class="payment-privacy">Нажимая на кнопку, вы соглашаетесь на обработку персональных данных.</p>
             <p class="payment-note">Если отмечены оба варианта, сформируются два отдельных платежа. Можно выбрать один или оба.</p>
           </form>
         </div>
