@@ -205,7 +205,6 @@ byId("payment-form")?.addEventListener("submit", (event) => {
   }
   const summary = paymentDialog.querySelector(".dialog-summary");
   summary.replaceChildren();
-  const student = byId("payment-form").elements.namedItem("student")?.value.trim();
   selected.forEach(([kind]) => {
     const row = document.createElement("div");
     row.className = "dialog-payment-row";
@@ -217,9 +216,7 @@ byId("payment-form")?.addEventListener("submit", (event) => {
     const amount = document.createElement("strong");
     title.textContent = kind === "tuition" ? "Оплата занятий" : "Пожертвование";
     commentLabel.textContent = "Комментарий к платежу";
-    description.textContent = kind === "tuition"
-      ? `Пожертвование на оплату занятий в ансамбле «Эльданс»${student ? ` · ${student}` : ""}`
-      : "Пожертвование на развитие коллектива: костюмы, реквизит и поездки";
+    description.textContent = "ПОЖЕРТВОВАНИЕ";
     amount.textContent = formatRubles(selectedAmount(kind));
     details.append(title, commentLabel, description);
     row.append(details, amount);
